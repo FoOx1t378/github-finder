@@ -1,0 +1,111 @@
+.info {
+
+    &__profile {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+
+        &_back {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+
+            &_btn {
+                background: #888787;
+                color: #000;
+                font-weight: 500;
+                font-size: 20px;
+                padding: 10px;
+                border-radius: 5px;
+                transition: 0.3s;
+
+                &:hover {
+                  background: #a3a2a2;
+                    color: #3a3a3a;  
+                }
+            }
+        }
+
+        &_about {
+            border: #000 dotted 1px;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            height: 250px;
+
+            &_img {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                max-width: 500px;
+                width: 100%;
+                height: 100%;
+            }
+
+            &_img img {
+                border-radius: 50%;
+                width: 150px;
+                height: 150px;
+            }
+
+            &_git {
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+
+                &_link {
+                    background: #2c2c2c;
+                    padding: 5px;
+                    border-radius: 5px;
+                    font-weight: 500;
+                    font-size: 22px;
+                    color: #fff;
+                }
+
+                &_title {
+                    font-weight: 500;
+                    font-size: 22px;  
+                }
+            }
+        }
+
+        &_count {
+            border: 1px dotted #000;
+
+            &_list {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 30px;
+                padding: 15px;
+
+
+                &_item_p {
+                    font-weight: 500;
+                    font-size: 15px;
+                }
+            }
+        }
+
+        &_post {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+            &_box {
+                display: flex;
+                justify-content: flex-start;
+                align-items: center;
+                padding: 15px;
+                width: 100%;
+                border: #000 dotted 1px;
+
+                &_title {
+                    color: #bb0000;
+                    font-weight: 500;
+                    font-size: 16px;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,69 @@
+@import url("./fonts.scss");
+@import url("./Navbar.scss");
+@import url("./Home.scss");
+@import url("./InfoUser.scss");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    max-width: 1150px;
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+    margin: 0  auto;
+}
+
+input,
+button {
+    outline: none;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+}
+
+.logo {
+   color: #fff;
+   font-weight: 700;
+   font-size: 45px;
+}
+
+.red {
+    background: #970202;
+    padding: 5px;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.green {
+    background: #058601;
+    padding: 5px;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.ligt_grey {
+    background: #c4c4c4;
+    padding: 5px;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.dark_grey {
+    background: #242424;
+    padding: 5px;
+    border-radius: 5px;
+    color: #fff;
+}
+
